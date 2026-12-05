@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=HyperX QuadCast
+GenericName=Control del micrófono
+Comment=Brillo, color y volumen del HyperX QuadCast 2
+Exec=hyperx-quadcast
+Icon=hyperx-quadcast
+Terminal=false
+Categories=AudioVideo;Audio;Mixer;Settings;
+Keywords=hyperx;quadcast;microfono;micrófono;rgb;volumen;pipewire;kde;
+StartupWMClass=hyperx-quadcast

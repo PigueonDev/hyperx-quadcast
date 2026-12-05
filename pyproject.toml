@@ -1,0 +1,22 @@
+[project]
+name = "hyperx-quadcast"
+version = "1.0.0"
+description = "Brillo, color y volumen del HyperX QuadCast 2 en Linux"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "PySide6>=6.6",
+  "hidapi>=0.14",
+]
+
+[project.scripts]
+hyperx-quadcast = "quadcast.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["quadcast*"]
+
+[tool.setuptools.package-data]
+quadcast = ["assets/*"]

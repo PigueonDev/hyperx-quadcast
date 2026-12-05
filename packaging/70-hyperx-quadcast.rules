@@ -1,0 +1,11 @@
+# Permite al usuario de la sesión controlar las luces sin ejecutar el
+# programa como root. El nombre empieza con 70 para que «uaccess» se aplique
+# antes de 73-seat-late.rules.
+
+# QuadCast 2 (brillo) y QuadCast 2 S (color), por hidraw.
+KERNEL=="hidraw*", ATTRS{idVendor}=="03f0", ATTRS{idProduct}=="09af", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="03f0", ATTRS{idProduct}=="02b5", TAG+="uaccess"
+
+# QuadCast S y DuoCast, por libusb.
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0951", ATTR{idProduct}=="171f", TAG+="uaccess"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="03f0", ATTR{idProduct}=="0f8b|068c|0294|028c|048c|0d8b|098c", TAG+="uaccess"
